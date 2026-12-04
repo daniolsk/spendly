@@ -247,7 +247,7 @@ function TransactionForm({
       <InputGroup className="h-12">
         <InputGroupInput
           id="tx-amount"
-          inputMode="text"
+          inputMode="decimal"
           autoComplete="off"
           placeholder={toInputValue(0, currency)}
           value={amount}
